@@ -71,20 +71,22 @@ class _NewSubmissionState extends State<NewSubmission> {
                     height: 10,
                   ),
                   _createField(descriptionController, 10, 1000, 'Description'),
-                  FlatButton(
+                  TextButton(
                     onPressed: () {
                       setState(() {
                         isLoading = true;
                       });
                       _submitPost(context);
                     },
+                    style: TextButton.styleFrom(
+                      foregroundColor: Theme.of(context).primaryColor,
+                    ),
                     child: const Text(
                       'Submit',
                       style: TextStyle(
                         fontWeight: FontWeight.bold,
                       ),
                     ),
-                    textColor: Theme.of(context).primaryColor,
                   ),
                 ]),
               ),
