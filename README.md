@@ -41,6 +41,25 @@ There is no global server at the moment. Instead, the user must host a local dat
 ## Bright light 🔆
 Although the app is not ready for a v1 release, it's not that far from being so. If the team is interested in furthering its vision, it can be ready for release with some touchups.
 
+## Community Help App (Supabase edition) 🚀
+
+A modern, self-contained Flutter front-end has been added under
+[`front-end/community_app/`](front-end/community_app/).
+
+It replaces the original Java/PostgreSQL backend with **Supabase** (managed
+Postgres + Auth) and implements the core volunteering flow:
+
+* Browse open help requests
+* Post a new help request (title, description, category, location)
+* Accept a request as a volunteer
+
+See the [community_app README](front-end/community_app/README.md) for full
+setup and run instructions.
+
+> The original app in `front-end/App/` remains unchanged.
+
+---
+
 ## Credits ✍️
 * Atakan Coban
 * Alija Levic
